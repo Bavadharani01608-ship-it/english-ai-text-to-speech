@@ -22,7 +22,7 @@ function App() {
     setError('')
 
     try {
-      const response = await fetch('/api/tts', {
+      const response = await fetch('https://english-ai-text-to-speech-1.onrender.com/api/tts', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
